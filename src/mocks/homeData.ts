@@ -1,0 +1,122 @@
+export const featuredDestinations = [
+  {
+    id: 'kyoto',
+    name: 'Kioto',
+    country: 'Japón',
+    description: 'Templos milenarios, jardines zen y la magia de los cerezos en flor. Un viaje al corazón del Japón tradicional.',
+    price: 'Desde $1,850 USD',
+    duration: '7 días recomendados',
+    rating: 4.8,
+    image: 'https://readdy.ai/api/search-image?query=Kyoto%20Japan%20ancient%20temple%20with%20cherry%20blossoms%20in%20full%20bloom%2C%20warm%20golden%20hour%20lighting%2C%20traditional%20Japanese%20architecture%20with%20curved%20roofs%2C%20stone%20path%20winding%20through%20zen%20garden%2C%20soft%20natural%20tones%2C%20travel%20photography%20style%20with%20dreamy%20atmosphere&width=800&height=1067&seq=dest-kyoto-01&orientation=portrait',
+    tags: ['Cultura', 'Gastronomía', 'Naturaleza'],
+  },
+  {
+    id: 'santorini',
+    name: 'Santorini',
+    country: 'Grecia',
+    description: 'Atardeceres de ensueño sobre el Egeo, casas blancas con cúpulas azules y playas volcánicas únicas.',
+    price: 'Desde $2,200 USD',
+    duration: '5 días recomendados',
+    rating: 4.9,
+    image: 'https://readdy.ai/api/search-image?query=Santorini%20Greece%20whitewashed%20buildings%20with%20blue%20domes%20overlooking%20the%20Aegean%20Sea%20at%20sunset%2C%20warm%20golden%20and%20pastel%20tones%2C%20bougainvillea%20flowers%20cascading%20down%20walls%2C%20caldera%20view%2C%20luxury%20travel%20photography%20with%20soft%20dreamy%20light&width=800&height=1067&seq=dest-santorini-02&orientation=portrait',
+    tags: ['Romántico', 'Playas', 'Fotografía'],
+  },
+  {
+    id: 'cuzco',
+    name: 'Cusco',
+    country: 'Perú',
+    description: 'La puerta de entrada a Machu Picchu, con calles empedradas, mercados coloridos y una cultura viva milenaria.',
+    price: 'Desde $1,200 USD',
+    duration: '6 días recomendados',
+    rating: 4.7,
+    image: 'https://readdy.ai/api/search-image?query=Cusco%20Peru%20colorful%20colonial%20architecture%20with%20cobblestone%20streets%20and%20Andes%20mountains%20in%20background%2C%20warm%20earthy%20terracotta%20tones%2C%20traditional%20textiles%20hanging%20on%20balconies%2C%20golden%20sunlight%2C%20travel%20documentary%20photography%20style&width=800&height=1067&seq=dest-cusco-03&orientation=portrait',
+    tags: ['Aventura', 'Historia', 'Cultura'],
+  },
+  {
+    id: 'bali',
+    name: 'Bali',
+    country: 'Indonesia',
+    description: 'La isla de los dioses: arrozales en terrazas, templos sagrados, playas paradisíacas y una espiritualidad única.',
+    price: 'Desde $1,500 USD',
+    duration: '10 días recomendados',
+    rating: 4.8,
+    image: 'https://readdy.ai/api/search-image?query=Bali%20Indonesia%20lush%20green%20rice%20terraces%20at%20sunrise%20with%20palm%20trees%2C%20traditional%20Balinese%20temple%20gate%20in%20foreground%2C%20warm%20tropical%20light%2C%20serene%20and%20peaceful%20atmosphere%2C%20vibrant%20greens%20against%20golden%20sky%2C%20travel%20editorial%20photography&width=800&height=1067&seq=dest-bali-04&orientation=portrait',
+    tags: ['Naturaleza', 'Espiritualidad', 'Playas'],
+  },
+  {
+    id: 'paris',
+    name: 'París',
+    country: 'Francia',
+    description: 'La ciudad del amor y la luz: arte, gastronomía de clase mundial, boulevards elegantes y una atmósfera inigualable.',
+    price: 'Desde $2,500 USD',
+    duration: '5 días recomendados',
+    rating: 4.6,
+    image: 'https://readdy.ai/api/search-image?query=Paris%20France%20Eiffel%20Tower%20view%20from%20charming%20cobblestone%20street%20with%20cafe%20tables%2C%20warm%20evening%20light%2C%20Haussmann%20architecture%2C%20romantic%20atmosphere%2C%20soft%20golden%20and%20cream%20tones%2C%20elegant%20travel%20photography&width=800&height=1067&seq=dest-paris-05&orientation=portrait',
+    tags: ['Romántico', 'Gastronomía', 'Arte'],
+  },
+];
+
+export const testimonials = [
+  {
+    id: 1,
+    name: 'María García',
+    location: 'Madrid, España',
+    avatar: 'https://readdy.ai/api/search-image?query=Professional%20headshot%20of%20a%20Spanish%20woman%20in%20her%2030s%20with%20warm%20smile%2C%20natural%20lighting%2C%20simple%20neutral%20background%2C%20clean%20portrait%20photography&width=120&height=120&seq=avatar-maria-01&orientation=squarish',
+    rating: 5,
+    text: 'ViajaPlan me ayudó a organizar un viaje de 15 días por Japón que jamás habría podido planificar sola. Las recomendaciones de alojamiento y restaurantes fueron impecables. Cada detalle estaba cuidado y pude disfrutar cada momento sin preocupaciones.',
+  },
+  {
+    id: 2,
+    name: 'Carlos Mendoza',
+    location: 'Ciudad de México, México',
+    avatar: 'https://readdy.ai/api/search-image?query=Professional%20headshot%20of%20a%20Mexican%20man%20in%20his%20late%2030s%20with%20confident%20expression%2C%20natural%20lighting%2C%20simple%20neutral%20background%2C%20clean%20portrait%20photography&width=120&height=120&seq=avatar-carlos-02&orientation=squarish',
+    rating: 5,
+    text: 'Increíble la facilidad con la que pude armar un itinerario completo para mi luna de miel en Grecia. Las sugerencias de actividades y los tiempos estimados fueron súper acertados. Mi esposa y yo quedamos encantados con la experiencia.',
+  },
+  {
+    id: 3,
+    name: 'Ana Luisa Rojas',
+    location: 'Bogotá, Colombia',
+    avatar: 'https://readdy.ai/api/search-image?query=Professional%20headshot%20of%20a%20Colombian%20woman%20in%20her%20early%2030s%20with%20friendly%20smile%2C%20natural%20lighting%2C%20simple%20neutral%20background%2C%20clean%20portrait%20photography&width=120&height=120&seq=avatar-ana-03&orientation=squarish',
+    rating: 4,
+    text: 'Al principio era escéptica con los planificadores de viaje, pero ViajaPlan superó mis expectativas. Pude descubrir destinos en Perú que ni siquiera sabía que existían. Las rutas de transporte sugeridas me ahorraron muchísimo tiempo y dinero.',
+  },
+];
+
+export const howItWorksSteps = [
+  {
+    id: 1,
+    icon: 'ri-search-eye-line',
+    title: 'Descubre',
+    description: 'Explora cientos de destinos cuidadosamente seleccionados con recomendaciones detalladas de expertos viajeros.',
+    color: 'rose',
+  },
+  {
+    id: 2,
+    icon: 'ri-heart-add-line',
+    title: 'Personaliza',
+    description: 'Guarda tus destinos favoritos, elige fechas, transportes, hospedaje y actividades que se ajusten a tu estilo.',
+    color: 'emerald',
+  },
+  {
+    id: 3,
+    icon: 'ri-road-map-line',
+    title: 'Organiza',
+    description: 'Tu itinerario se construye automáticamente con tiempos estimados, mapas y toda la información en un solo lugar.',
+    color: 'amber',
+  },
+  {
+    id: 4,
+    icon: 'ri-flight-takeoff-line',
+    title: 'Viaja',
+    description: 'Con todo listo, solo queda hacer las maletas y disfrutar. Tu plan de viaje siempre accesible desde cualquier dispositivo.',
+    color: 'sky',
+  },
+];
+
+export const plannerFeatures = [
+  { label: 'Itinerarios inteligentes', active: true },
+  { label: 'Presupuesto', active: false },
+  { label: 'Clima', active: false },
+  { label: 'Mapas offline', active: false },
+];
